@@ -1,0 +1,14 @@
+com\bank\common_domain\model\CustomerDto.class
+com\bank\common_domain\entity\CustomerOtp.class
+com\bank\common_domain\model\RequestOtp.class
+com\bank\common_domain\model\AccountModel.class
+com\bank\common_domain\model\CustomerAccountResponse.class
+com\bank\common_domain\model\CustomerModel.class
+com\bank\common_domain\model\TransactionRequest.class
+com\bank\common_domain\entity\TransactionEntity.class
+com\bank\common_domain\model\TransactionResponse.class
+com\bank\common_domain\model\VerifyOtp.class
+com\bank\common_domain\entity\CustomerEntity.class
+com\bank\common_domain\model\TransactionListResponse.class
+com\bank\common_domain\entity\AccountEntity.class
+com\bank\common_domain\model\AccountNotificationModel.class
