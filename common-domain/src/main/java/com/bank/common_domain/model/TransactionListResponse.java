@@ -4,20 +4,32 @@ import java.util.List;
 
 public class TransactionListResponse {
 
-    private List<TransactionResponse> transactions;
+	private int totalCount; // or long, as per application
+	// with getter and setter
 
-    public TransactionListResponse() {
-    }
+	public int getTotalCount() {
+		return totalCount;
+	}
 
-    public TransactionListResponse(List<TransactionResponse> transactions) {
-        this.transactions = transactions;
-    }
+	public void setTotalCount(int totalCount) {
+		this.totalCount = totalCount;
+	}
 
-    public List<TransactionResponse> getTransactions() {
-        return transactions;
-    }
+	private List<TransactionResponse> transactions;
 
-    public void setTransactions(List<TransactionResponse> transactions) {
-        this.transactions = transactions;
-    }
+	public TransactionListResponse() {
+	}
+
+	public TransactionListResponse(List<TransactionResponse> transactions) {
+		this.transactions = transactions;
+	}
+
+	public List<TransactionResponse> getTransactions() {
+		return transactions;
+	}
+
+	public void setTransactions(List<TransactionResponse> transactions) {
+		this.transactions = transactions;
+	}
+
 }
