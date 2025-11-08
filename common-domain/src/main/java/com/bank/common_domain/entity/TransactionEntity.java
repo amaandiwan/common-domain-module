@@ -42,9 +42,6 @@ public class TransactionEntity {
     @Column(name = "failed_reason", length = 255)
     private String failedReason;
 
-    @Column(name = "transaction_type", length = 10, nullable = false)
-    private String transactionType;
-
     @CreationTimestamp
     @Column(name = "initiated_timestamp", nullable = false, updatable = false)
     private LocalDateTime initiatedTimestamp;
@@ -54,10 +51,7 @@ public class TransactionEntity {
     private LocalDateTime lastUpdatedTimestamp;
 
     public TransactionEntity() {
-        // Default constructor
     }
-
-    // Getters and setters...
 
     public Long getId() {
         return id;
@@ -139,14 +133,6 @@ public class TransactionEntity {
         this.failedReason = failedReason;
     }
 
-    public String getTransactionType() {
-        return transactionType;
-    }
-
-    public void setTransactionType(String transactionType) {
-        this.transactionType = transactionType;
-    }
-
     public LocalDateTime getInitiatedTimestamp() {
         return initiatedTimestamp;
     }
@@ -163,8 +149,6 @@ public class TransactionEntity {
         this.lastUpdatedTimestamp = lastUpdatedTimestamp;
     }
 
-    // Optional: Override equals and hashCode
-
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
@@ -179,8 +163,6 @@ public class TransactionEntity {
         return Objects.hash(id, transactionId);
     }
 
-    // Optional: Override toString
-
     @Override
     public String toString() {
         return "TransactionEntity{" +
@@ -194,7 +176,6 @@ public class TransactionEntity {
                 ", message='" + message + '\'' +
                 ", paymentStatus='" + paymentStatus + '\'' +
                 ", failedReason='" + failedReason + '\'' +
-                ", transactionType='" + transactionType + '\'' +
                 ", initiatedTimestamp=" + initiatedTimestamp +
                 ", lastUpdatedTimestamp=" + lastUpdatedTimestamp +
                 '}';

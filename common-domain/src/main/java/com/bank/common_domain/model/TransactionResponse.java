@@ -3,113 +3,114 @@ package com.bank.common_domain.model;
 import java.time.LocalDateTime;
 
 public class TransactionResponse {
-	private String transactionId;
-	private String fromAccountId;
-	private String fromIfscCode;
-	private String toAccountId;
-	private String toIfscCode;
-	private float amount;
-	private String message;
-	private String paymentStatus;
-	private String transactionType;
-	private LocalDateTime initiatedTimestamp;
-	private LocalDateTime lastUpdatedTimestamp;
-	private String failedReason;
+    private String transactionId;
+    private String fromAccountId;
+    private String fromIfscCode;
+    private String toAccountId;
+    private String toIfscCode;
+    private float amount;
+    private String message;
+    private String paymentStatus;
+    private LocalDateTime initiatedTimestamp;
+    private LocalDateTime lastUpdatedTimestamp;
+    private String failedReason;
+    
+    // New field to indicate transaction direction for the queried account
+    private String transactionDirection; // "DEBIT" or "CREDIT"
 
-	public String getTransactionId() {
-		return transactionId;
-	}
+    public String getTransactionId() {
+        return transactionId;
+    }
 
-	public void setTransactionId(String transactionId) {
-		this.transactionId = transactionId;
-	}
+    public void setTransactionId(String transactionId) {
+        this.transactionId = transactionId;
+    }
 
-	public String getFromAccountId() {
-		return fromAccountId;
-	}
+    public String getFromAccountId() {
+        return fromAccountId;
+    }
 
-	public void setFromAccountId(String fromAccountId) {
-		this.fromAccountId = fromAccountId;
-	}
+    public void setFromAccountId(String fromAccountId) {
+        this.fromAccountId = fromAccountId;
+    }
 
-	public String getFromIfscCode() {
-		return fromIfscCode;
-	}
+    public String getFromIfscCode() {
+        return fromIfscCode;
+    }
 
-	public void setFromIfscCode(String fromIfscCode) {
-		this.fromIfscCode = fromIfscCode;
-	}
+    public void setFromIfscCode(String fromIfscCode) {
+        this.fromIfscCode = fromIfscCode;
+    }
 
-	public String getToAccountId() {
-		return toAccountId;
-	}
+    public String getToAccountId() {
+        return toAccountId;
+    }
 
-	public void setToAccountId(String toAccountId) {
-		this.toAccountId = toAccountId;
-	}
+    public void setToAccountId(String toAccountId) {
+        this.toAccountId = toAccountId;
+    }
 
-	public String getToIfscCode() {
-		return toIfscCode;
-	}
+    public String getToIfscCode() {
+        return toIfscCode;
+    }
 
-	public void setToIfscCode(String toIfscCode) {
-		this.toIfscCode = toIfscCode;
-	}
+    public void setToIfscCode(String toIfscCode) {
+        this.toIfscCode = toIfscCode;
+    }
 
-	public float getAmount() {
-		return amount;
-	}
+    public float getAmount() {
+        return amount;
+    }
 
-	public void setAmount(float amount) {
-		this.amount = amount;
-	}
+    public void setAmount(float amount) {
+        this.amount = amount;
+    }
 
-	public String getMessage() {
-		return message;
-	}
+    public String getMessage() {
+        return message;
+    }
 
-	public void setMessage(String message) {
-		this.message = message;
-	}
+    public void setMessage(String message) {
+        this.message = message;
+    }
 
-	public String getPaymentStatus() {
-		return paymentStatus;
-	}
+    public String getPaymentStatus() {
+        return paymentStatus;
+    }
 
-	public void setPaymentStatus(String paymentStatus) {
-		this.paymentStatus = paymentStatus;
-	}
+    public void setPaymentStatus(String paymentStatus) {
+        this.paymentStatus = paymentStatus;
+    }
 
-	public String getTransactionType() {
-		return transactionType;
-	}
+    public LocalDateTime getInitiatedTimestamp() {
+        return initiatedTimestamp;
+    }
 
-	public void setTransactionType(String transactionType) {
-		this.transactionType = transactionType;
-	}
+    public void setInitiatedTimestamp(LocalDateTime initiatedTimestamp) {
+        this.initiatedTimestamp = initiatedTimestamp;
+    }
 
-	public LocalDateTime getInitiatedTimestamp() {
-		return initiatedTimestamp;
-	}
+    public LocalDateTime getLastUpdatedTimestamp() {
+        return lastUpdatedTimestamp;
+    }
 
-	public void setInitiatedTimestamp(LocalDateTime initiatedTimestamp) {
-		this.initiatedTimestamp = initiatedTimestamp;
-	}
+    public void setLastUpdatedTimestamp(LocalDateTime lastUpdatedTimestamp) {
+        this.lastUpdatedTimestamp = lastUpdatedTimestamp;
+    }
 
-	public LocalDateTime getLastUpdatedTimestamp() {
-		return lastUpdatedTimestamp;
-	}
+    public String getFailedReason() {
+        return failedReason;
+    }
 
-	public void setLastUpdatedTimestamp(LocalDateTime lastUpdatedTimestamp) {
-		this.lastUpdatedTimestamp = lastUpdatedTimestamp;
-	}
+    public void setFailedReason(String failedReason) {
+        this.failedReason = failedReason;
+    }
 
-	public String getFailedReason() {
-		return failedReason;
-	}
+    public String getTransactionDirection() {
+        return transactionDirection;
+    }
 
-	public void setFailedReason(String failedReason) {
-		this.failedReason = failedReason;
-	}
-
+    public void setTransactionDirection(String transactionDirection) {
+        this.transactionDirection = transactionDirection;
+    }
 }
